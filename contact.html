@@ -19,13 +19,13 @@
         <nav>
         <ul class="nav justify-content-end">
             <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                <a class="nav-link" href="index.html">Home</a>
             </li>
             <li class="nav-item">
                 <a class="nav-link" href="detail.html">Detail</a>
             </li>
             <li class="nav-item">
-                <a class="nav-link" href="contact.html">Contact</a>
+                <a class="nav-link active" aria-current="page" href="contact.html">Contact</a>
             </li>
             <li class="nav-item">
                 <button type="button" id="themeBtn" class="nav-link" aria-pressed="false">Dark mode</button>
@@ -34,51 +34,63 @@
         </nav>
     </header>
 
+    <div class="container mt-5">
 
-<div class="container mt-5">
+      <form>
+        <div class="row">
+          <div class="form-field md:col-6 mb-3 mt-5">
+            <label for="exampleInputFirstName" class="form-label">First Name</label>
+            <input type="text" class="form-control" id="exampleInputFirstName">
+          </div>
 
-  <form>
-    <div class="row">
-      <div class="form-field md:col-6 mb-3 mt-5">
-        <label for="exampleInputFirstName" class="form-label">First Name</label>
-        <input type="text" class="form-control" id="exampleInputFirstName">
-      </div>
+          <div class="form-field md:col-6 mb-3 mt-5">
+            <label for="exampleInputLastName" class="form-label">Last Name</label>
+            <input type="text" class="form-control" id="exampleInputLastName">
+          </div>
+        </div>
 
-      <div class="form-field md:col-6 mb-3 mt-5">
-        <label for="exampleInputLastName" class="form-label">Last Name</label>
-        <input type="text" class="form-control" id="exampleInputLastName">
-      </div>
+        <div class="form-field mb-3 mt-5">
+          <label for="exampleInputEmail1" class="form-label">Email address</label>
+          <input type="email" class="form-control" id="exampleInputEmail1" placeholder="name@example.com">
+          <div id="emailHelp" class="form-text">We’ll never share your email with anyone else.</div>
+        </div>
+
+        <div class="form-field mb-3">
+          <label class="form-label" for="inputGroupSelect01">Program</label>
+          <select class="form-control" id="inputGroupSelect01">
+            <option selected>Choose...</option>
+            <option value="1">DEM</option>
+            <option value="2">CCIT</option>
+            <option value="3">PWC</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="exampleFormControlTextarea2" class="form-label">Leave your comments here:</label>
+          <textarea class="form-control" id="exampleFormControlTextarea2" rows="4"></textarea>
+        </div>
+
+        <div class="mb-5 mt-5 form-field">
+          <input type="checkbox" id="exampleCheck1" class="check">
+          <label for="exampleCheck1">I agree to the Terms and Conditions.</label>
+        </div>
+
+        <button type="submit" class="btn-solid theme-primary">Submit</button>
+      </form>
     </div>
 
-    <div class="form-field mb-3 mt-5">
-      <label for="exampleInputEmail1" class="form-label">Email address</label>
-      <input type="email" class="form-control" id="exampleInputEmail1" placeholder="name@example.com">
-      <div id="emailHelp" class="form-text">We’ll never share your email with anyone else.</div>
-    </div>
+    <main></main>
 
-    <div class="form-field mb-3">
-      <label class="form-label" for="inputGroupSelect01">Program</label>
-      <select class="form-control" id="inputGroupSelect01">
-        <option selected>Choose...</option>
-        <option value="1">DEM</option>
-        <option value="2">CCIT</option>
-        <option value="3">PWC</option>
-      </select>
-    </div>
+   <footer class="site-footer">
+        <p> &copy; 2026 Braxton Rayan </p>
+        <a href="https://www.instagram.com/braxyyz/" target="_blank"><img src="images/instagram.png" alt="logo"></a>
+        <a href="https://www.linkedin.com/in/braxtonrayan/" target="_blank"><img src="images/linkedin.png" alt="logo"></a>
+        <a href="https://github.com/braxyyz" target="_blank"><img src="images/github.png" alt="logo"></a>
+        <p> Braxton.Rayan@mail.utoronto.ca</p>
+    </footer>
 
-    <div class="form-field">
-      <label for="exampleFormControlTextarea2" class="form-label">Leave your comments here:</label>
-      <textarea class="form-control" id="exampleFormControlTextarea2" rows="4"></textarea>
-    </div>
-
-    <div class="mb-5 mt-5 form-field">
-      <input type="checkbox" id="exampleCheck1" class="check">
-      <label for="exampleCheck1">I agree to the Terms and Conditions.</label>
-    </div>
-
-    <button type="submit" class="btn-solid theme-primary">Submit</button>
-  </form>
-</div>
+</body>
+</html>
 
 </body>
 </html>
