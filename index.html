@@ -13,6 +13,7 @@
 </head>
 <body>
 
+
     <header class="site-header">
         <a href="index.html"><img src="images/braxyyz.png" alt="logo"/></a>
         <nav>
@@ -26,32 +27,47 @@
             <li class="nav-item">
                 <a class="nav-link" href="contact.html">Contact</a>
             </li>
-            <button type="button" id="themeBtn" class="btn-subtle theme-secondary" aria-pressed="false">Dark mode</button>
+            <li class="nav-item">
+                <button type="button" id="themeBtn" class="nav-link" aria-pressed="false">Dark mode</button>
+            </li>
         </ul>
         </nav>
     </header>
 
     <main>
-        <div id="carouselPeek" class="carousel slide" data-bs-ends="stop" style="--bs-carousel-items-peek: 3rem; --bs-carousel-items-gap: 1rem;">
-            <div class="d-flex justify-content-between align-items-center">
-            <h5 class="mb-0">Main Spotlight Banner</h5>
-                <div>
-                    <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselPeek" data-bs-slide="prev" style="--bs-carousel-control-icon-width: 1rem;">
-                        <span class="carousel-icon-prev" aria-hidden="true"></span>
-                        <span class="visually-hidden">Previous</span>
-                    </button>
-                    <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselPeek" data-bs-slide="next" style="--bs-carousel-control-icon-width: 1rem;">
-                        <span class="carousel-icon-next" aria-hidden="true"></span>
-                        <span class="visually-hidden">Next</span>
-                    </button>
+        <div class="container mt-5">
+            <div id="carouselStackedIndicators" class="carousel slide">
+            <div class="carousel-inner rounded-5">
+                <div class="carousel-item active">
+                <img src="images/banff.JPEG" class="d-block w-100" alt="Wideshot of students and professors chatting during the Meet the Profs event 2026">
+                </div>
+                <div class="carousel-item">
+                <img src="images/crystler.JPEG" class="d-block w-100" alt="Group Pic of Executive and associate Members of the ICCIT Council">
+                </div>
+                <div class="carousel-item">
+                <img src="images/grand_central_station.JPEG" class="d-block w-100" alt="Close of students and professors chatting around a table">
                 </div>
             </div>
-            <div class="carousel-inner">
-                <div class="carousel-item active"><img src="images/banff.JPEG" class="d-block w-100 rounded-5" alt="..."></div>
-                <div class="carousel-item"><img src="images/crystler.JPEG" class="d-block w-100 rounded-5" alt="..."></div>
-                <div class="carousel-item"><img src="images/grand_central_station.JPEG" class="d-block w-100 rounded-5" alt="..."></div>
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide="prev">
+                    <span class="carousel-icon-prev" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide="next">
+                    <span class="carousel-icon-next" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+                </div>
+                <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+            </div>
             </div>
         </div>
+        <div class="container mt-5">
         <div class="my-4">
             <label for="searchBox" class="form-label">Search</label>
             <input type="search" id="searchBox" class="form-control" placeholder="Type to search">
@@ -67,12 +83,14 @@
         <p id="count" role="status" aria-live="polite"></p>
         <p>Saved: <span id="savedCount">0</span></p>
 
+        </div>
+
         <!-- JavaScript draws the cards here. Leave this container empty. -->
         <div class="row g-4" id="gallery"></div>
     </main>
 
     <footer>
-        <p>CCT36- - Project 2</p>
+        <p>CCT360 - Project 2</p>
     </footer>
 
 </body>
