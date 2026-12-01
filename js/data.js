@@ -1,5 +1,5 @@
 const projectportfolio = [
-  { id: 1, title: "CampusWay Navigation App", category: "Design", description: "A mobile app that helps students navigate campus with interactive maps and route planning.", image: "campusway.jpg", year: 2026, featured: true },
+  { id: 1, title: "CampusWay Navigation App", category: "Design", description: "A mobile app that helps students navigate campus with interactive maps and route planning.", image: "nyx.jpg", year: 2026, featured: true },
   { id: 2, title: "Coffee House Brand Refresh", category: "Design", description: "A branding project featuring logo design, packaging concepts, and marketing materials.", image: "coffee-brand.jpg", year: 2025, featured: false },
   { id: 3, title: "Urban Perspectives", category: "Video", description: "A photography series capturing architecture, culture, and everyday city life.", image: "urban-perspectives.jpg", year: 2026, featured: true },
   { id: 4, title: "Fitness Dashboard", category: "Photography", description: "A modern dashboard for tracking workouts, health metrics, and fitness goals.", image: "fitness-dashboard.jpg", year: 2025, featured: false },

@@ -13,7 +13,6 @@
 </head>
 <body>
 
-
     <header class="site-header">
         <a href="index.html"><img src="images/braxyyz.png" alt="logo"/></a>
         <nav>
@@ -28,7 +27,10 @@
                 <a class="nav-link" href="contact.html">Contact</a>
             </li>
             <li class="nav-item">
-                <button type="button" id="themeBtn" class="nav-link" aria-pressed="false">Dark mode</button>
+                <a class="nav-link" id="themeBtn" href="#">Dark Mode</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#" id="savedCount"> 0</a>
             </li>
         </ul>
         </nav>
@@ -80,12 +82,8 @@
             <button type="button" class="btn-solid theme-primary filter-btn" data-category="Meals" aria-pressed="false">Video</button>
         </div>
 
-        <p id="count" role="status" aria-live="polite"></p>
-        <p>Saved: <span id="savedCount">0</span></p>
-
         </div>
 
-        <!-- JavaScript draws the cards here. Leave this container empty. -->
         <div class="row g-4" id="gallery"></div>
     </main>
 

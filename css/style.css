@@ -28,11 +28,6 @@ p, a, li, strong {
     font-size: 25px;
 }
 
-.site-header nav a {
-    margin: 40px;
-    letter-spacing: 2px;
-}
-
 .hero-grid {
     display: grid;
     grid-template-columns: 1fr;
@@ -77,6 +72,12 @@ p, a, li, strong {
     padding: 20px;
     margin: 20px;
 }
+
+.card-header {}
+.card-image {}
+.card-content {}
+.card-meta {}
+.category {}
 
 .detail-hero {
     border: 1px solid black;
