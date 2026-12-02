@@ -112,6 +112,23 @@ p, a, li, strong {
     max-width: 40px;
 }
 
+.social-links {
+  display: flex;
+  gap: 20px;
+}
+
+
+.project-sidebar {
+  display: grid;
+  gap: 1rem;
+}
+
+.sidebar-card {
+  padding: 1rem;
+  border-radius: 1rem;
+}
+
+
 @media (min-width: 768px) {
     .site-header {
         flex-direction: row;

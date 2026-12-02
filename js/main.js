@@ -21,8 +21,7 @@ gallery.innerHTML = projectportfolio.map(project => `
           <div class="card-content">
             <p>${project.description}</p>
           <div class="card-meta">
-                        <button class="save-btn btn-subtle theme-secondary" data-id="${project.id}">Save
-            </button>
+            <button class="save-btn theme-secondary btn-outline" data-id="${project.id}">Save</button>
           </div>
         </div>
       </div>
