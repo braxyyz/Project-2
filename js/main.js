@@ -1,3 +1,5 @@
+
+// DARK MODE TOGGLE
 const themeBtn = document.querySelector("#themeBtn");
 
 themeBtn.addEventListener("click", () => {
@@ -8,6 +10,7 @@ themeBtn.addEventListener("click", () => {
   themeBtn.setAttribute("aria-pressed", goDark);
 });
 
+// CARDS FROM THE ARRAY
 function cardHTML(project) {
   return `
     <div class="col-12 md:col-6 lg:col-4">
@@ -17,7 +20,7 @@ function cardHTML(project) {
           <div class="ratio ratio-16x9"><img src="images/${project.image}" alt="${project.title}" class="w-100 h-100 object-fit-cover rounded-6"></div>
           <h3>${project.title}</h3>
           <p>${project.description}</p>
-          <button type="button" class="btn-solid theme-primary mt-auto save-btn"\
+          <button type="button" class="theme-secondary btn-outline filter-btn mt-auto save-btn"\
                   data-id="${project.id}" aria-pressed="false"> Save </button>
         </div>
       </div>
@@ -27,6 +30,8 @@ function cardHTML(project) {
 const gallery = document.querySelector("#gallery");
 gallery.innerHTML = projectportfolio.map(cardHTML).join("");
 
+
+// SAVED COUNT 
 const savedIds = [];
 const savedCount = document.querySelector("#savedCount");
 
