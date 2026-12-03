@@ -6,5 +6,7 @@ const projectportfolio = [
   { id: 5, title: "Digital Illustration Collection", category: "Photography", description: "A collection of original character illustrations and experimental digital artwork.", image: "illustrations.jpg", year: 2026, featured: false },
   { id: 6, title: "Product Launch Animation", category: "Design", description: "A motion graphics project promoting a fictional technology product launch.", image: "animation.jpg", year: 2025, featured: true },
   { id: 7, title: "Portfolio Website", category: "Video", description: "A responsive portfolio website built to showcase creative work and projects.", image: "portfolio-site.jpg", year: 2026, featured: true },
-  { id: 8, title: "EventHub Platform", category: "Design", description: "An event booking platform allowing users to register and manage attendance online.", image: "eventhub.jpg", year: 2026, featured: false }
+  { id: 8, title: "EventHub Platform", category: "Design", description: "An event booking platform allowing users to register and manage attendance online.", image: "eventhub.jpg", year: 2026, featured: false },
+  { id: 9, title: "E-commerce Website", category: "Design", description: "A modern e-commerce platform for selling products online.", image: "ecommerce.jpg", year: 2026, featured: false }
+
 ];

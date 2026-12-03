@@ -7,27 +7,25 @@ themeBtn.addEventListener("click", () => {
   themeBtn.textContent = goDark ? "Light mode" : "Dark mode";
   themeBtn.setAttribute("aria-pressed", goDark);
 });
-const gallery = document.querySelector("#gallery");
 
-gallery.innerHTML = projectportfolio.map(project => `
-  <div class="col-12 md:col-6 lg:col-4">
-    <article class="card">
-      <div class="card-header" role="button" data-bs-toggle="collapse" data-bs-target="#project-${project.id}" aria-expanded="false">
-        <span class="category"> ${project.category} • ${project.year}</span>
-        <h3>${project.title}</h3>
+function cardHTML(project) {
+  return `
+    <div class="col-12 md:col-6 lg:col-4">
+      <div class="card h-100">
+        <div class="card-body d-flex flex-column">
+          <h4 class="card-title">${project.category} • ${project.year}</h4>
           <div class="ratio ratio-16x9"><img src="images/${project.image}" alt="${project.title}" class="w-100 h-100 object-fit-cover rounded-6"></div>
-      </div>
-      <div id="project-${project.id}" class="collapse">
-          <div class="card-content">
-            <p>${project.description}</p>
-          <div class="card-meta">
-            <button class="save-btn theme-secondary btn-outline" data-id="${project.id}">Save</button>
-          </div>
+          <h3>${project.title}</h3>
+          <p>${project.description}</p>
+          <button type="button" class="btn-solid theme-primary mt-auto save-btn"\
+                  data-id="${project.id}" aria-pressed="false"> Save </button>
         </div>
       </div>
-    </article>
-  </div>
-`).join("");
+    </div>
+  `;
+}
+const gallery = document.querySelector("#gallery");
+gallery.innerHTML = projectportfolio.map(cardHTML).join("");
 
 const savedIds = [];
 const savedCount = document.querySelector("#savedCount");
