@@ -3,38 +3,39 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Braxton Rayan</title>
+  <title>Detail</title>
   <link rel="stylesheet" href="css/bootstrap.min.css">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
   <script type="module" src="js/bootstrap.bundle.min.js"></script>
   <!-- defer runs your scripts after the page is ready. data.js must come before main.js -->
   <script src="js/data.js" defer></script>
   <script src="js/main.js" defer></script>
 </head>
-<body>
 
     <header class="site-header">
         <a href="index.html"><img src="images/braxyyz.png" alt="logo"/></a>
         <nav>
         <ul class="nav justify-content-end">
             <li class="nav-item">
-                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link" href="index.html">HOME</a>
             </li>
             <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="detail.html">Detail</a>
+                <a class="nav-link active" aria-current="page" href="detail.html">DETAIL</a>
             </li>
             <li class="nav-item">
-                <a class="nav-link" href="contact.html">Contact</a>
+                <a class="nav-link" href="contact.html">CONTACT</a>
             </li>
             <li class="nav-item">
-                <button type="button" id="themeBtn" class="nav-link" aria-pressed="false">Dark mode</button>
+                <a class="nav-link" id="themeBtn" href="#">DARK MODE</a>
             </li>
         </ul>
         </nav>
     </header>
 
 <main class="container py-5">
-
   <section class="mb-5">
     <h1>Urban Perspectives Photography Series</h1>
     <p class="lead">
@@ -87,7 +88,9 @@
         <li>Created portfolio-ready exhibition pieces.</li>
       </ul>
 
-      <section class="mt-5">
+   <!-- ACCORDION -->
+    
+    <section class="mt-5">
         <h2>Project FAQ</h2>
         <div class="accordion" id="projectFAQ">
           <div class="accordion-item">
@@ -95,7 +98,7 @@
               <button class="btn-solid theme-primary" type="button" data-bs-toggle="collapse" data-bs-target="#faq1"> What camera was used?</button>
             </h3>
 
-            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#projectFAQ">
+            <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#projectFAQ">
               <div class="accordion-body">
                 The project was photographed using a Canon EOS camera with
                 a combination of wide-angle and portrait lenses.
@@ -132,12 +135,13 @@
             </div>
           </div>
         </div>
-      </section>
+    </section>
     </article>
 
-    <aside class="col-12 md:col-4">
+    <!-- SIDEBAR -->
 
-      <div class="project-sidebar">
+    <aside class="col-12 md:col-4">
+    <div class="project-sidebar">
         <section class="sidebar-card">
           <h3>Project Information</h3>
           <p><strong>Type:</strong> Photography Portfolio</p>
@@ -167,9 +171,7 @@
       </div>
     </aside>
   </div>
-
 </main>
-
     
     <footer class="site-footer">
         <p>&copy; 2026 Braxton Rayan</p>

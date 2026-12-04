@@ -1,13 +1,12 @@
 
-h1, h2 {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-}
+h1, h2, h3 {
+    font-family: 'Archivo Black', serif;
+    }
 
-p, a, li, strong {
-    font-family: Arial, Helvetica, sans-serif;
-    text-decoration: none;
-    color: black;
-}
+.card h4 {
+    font-family: 'Archivo Black', serif;
+    color: #A7202F;
+    }
 
 .site-header img {
     max-width: 400px;
@@ -28,71 +27,31 @@ p, a, li, strong {
     font-size: 25px;
 }
 
-.hero-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 20px;
-    padding: 20px;
-    margin: 20px;
-}
+.site-header nav a {
+    font-family: 'Archivo Black', serif;
+    text-decoration: none;
+    color: rgb(0, 0, 0);
 
-.project-showcase {
-    border: 1px solid black;
-    box-shadow: 5px 5px 15px black;
-    padding: 20px;
-}
-
-.quick-links {
-    border: 1px solid black;
-    box-shadow: 5px 5px 10px black;
-    padding: 20px;
-}
-
-.cards-gallery {
-    display: grid;
-    grid-template-columns: 1fr;
-    padding: 20px;
-    margin: 20px;
-    gap: 20px;
 }
 
 .card {
-    border: 1px solid black;
-    box-shadow: 5px 5px 10px black;
+    border: 1px solid ECC757;
+    box-shadow: 5px 5px 30px #ECC757;
     display: flex;
     flex-direction: column;
     padding: 30px;
 }
 
-.card a {
-    margin-top: auto;
+.project-sidebar {
+  display: grid;
+  gap: 1rem;
+  border: 1px solid black;
+  box-shadow: 5px 5px 10px black;
 }
 
-.detail-layout {
-    padding: 20px;
-    margin: 20px;
-}
-
-.card-header {}
-.card-image {}
-.card-content {}
-.card-meta {}
-.category {}
-
-.detail-hero {
-    border: 1px solid black;
-    box-shadow: 5px 5px 10px black;
-    padding: 20px;
-    margin-bottom: 20px;
-}
-
-.content-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    border: 1px solid black;
-    box-shadow: 5px 5px 10px black;
-    padding: 30px;
-    gap: 50px;
+.sidebar-card {
+  padding: 1rem;
+  border-radius: 1rem;
 }
 
 .site-footer {
@@ -117,18 +76,21 @@ p, a, li, strong {
   gap: 20px;
 }
 
-
-.project-sidebar {
-  display: grid;
-  gap: 1rem;
+.container p, li, strong {
+    font-family: 'playfair display', serif;
+    font-size: 1.25rem;
 }
 
-.sidebar-card {
-  padding: 1rem;
-  border-radius: 1rem;
-}
-
-
+button
+    {
+        font-family: 'Archivo Black', serif;
+        font-size: 1.25rem;
+        background-color: #106D50;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        cursor: pointer;
+    }
 @media (min-width: 768px) {
     .site-header {
         flex-direction: row;

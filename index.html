@@ -6,6 +6,9 @@
   <title>Braxton Rayan</title>
   <link rel="stylesheet" href="css/bootstrap.min.css">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
   <script type="module" src="js/bootstrap.bundle.min.js"></script>
   <!-- defer runs your scripts after the page is ready. data.js must come before main.js -->
   <script src="js/data.js" defer></script>
@@ -13,21 +16,23 @@
 </head>
 <body>
 
+    <!-- HEADER WITH NAVBAR -->
+
     <header class="site-header">
         <a href="index.html"><img src="images/braxyyz.png" alt="logo"/></a>
         <nav>
         <ul class="nav justify-content-end">
             <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                <a class="nav-link active" aria-current="page" href="index.html">HOME</a>
             </li>
             <li class="nav-item">
-                <a class="nav-link" href="detail.html">Detail</a>
+                <a class="nav-link" href="detail.html">DETAIL</a>
             </li>
             <li class="nav-item">
-                <a class="nav-link" href="contact.html">Contact</a>
+                <a class="nav-link" href="contact.html">CONTACT</a>
             </li>
             <li class="nav-item">
-                <a class="nav-link" id="themeBtn" href="#">Dark Mode</a>
+                <a class="nav-link" id="themeBtn" href="#">DARK MODE</a>
             </li>
             <li class="nav-item">
                 <a class="nav-link" href="#" id="savedCount"> 0</a>
@@ -37,55 +42,64 @@
     </header>
 
     <main>
-            <div class="container mt-5">
-                <div id="carouselStackedIndicators" class="carousel slide">
-                    <div class="carousel-inner rounded-5 ratio ratio-16x9">
-                        <div class="carousel-item active h-100">
-                            <img src="images/cdmx.jpg" class="w-100 h-100 object-fit-cover" alt="A wide angle shot of a Cathedral in Mexico City in the night">
-                        </div>
-                        <div class="carousel-item h-100">
-                            <img src="images/nyx.jpg" class="w-100 h-100 object-fit-cover" alt="A wide-angle shot of a the New York city skyline">
-                        </div>
-                        <div class="carousel-item h-100">
-                            <img src="images/jasper.jpg" class="w-100 h-100 object-fit-cover" alt="A wide-angle shot of a mountain range in Jasper National Park, Canada">
-                        </div>
+
+    <!-- CAROUSEL -->
+
+        <div class="container mt-5">
+            <div id="carouselStackedIndicators" class="carousel slide">
+                <div class="carousel-inner rounded-5 ratio ratio-16x9">
+                    <div class="carousel-item active h-100">
+                        <img src="images/cdmx.jpg" class="w-100 h-100 object-fit-cover" alt="A wide angle shot of a Cathedral in Mexico City in the night">
                     </div>
-                <div class="d-flex justify-content-between align-items-center">
-                    <div>
-                        <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide="prev">
-                            <span class="carousel-icon-prev" aria-hidden="true"></span>
-                            <span class="visually-hidden">Previous</span>
-                        </button>
-                        <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide="next">
-                            <span class="carousel-icon-next" aria-hidden="true"></span>
-                            <span class="visually-hidden">Next</span>
-                        </button>
+                    <div class="carousel-item h-100">
+                        <img src="images/nyx.jpg" class="w-100 h-100 object-fit-cover" alt="A wide-angle shot of a the New York city skyline">
                     </div>
-                    <div class="carousel-indicators">
-                        <button type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-                        <button type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
-                        <button type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    <div class="carousel-item h-100">
+                        <img src="images/jasper.jpg" class="w-100 h-100 object-fit-cover" alt="A wide-angle shot of a mountain range in Jasper National Park, Canada">
                     </div>
                 </div>
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                    <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide="prev">
+                        <span class="carousel-icon-prev" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide="next">
+                        <span class="carousel-icon-next" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselStackedIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
             </div>
+        </div>
+
+    <!-- SEARCH AND FILTER -->
         
         <div class="container mt-5">
-        <div class="my-4">
-            <label for="searchBox" class="form-label">Search</label>
-            <input type="search" id="searchBox" class="form-control" placeholder="Type to search">
+            <div class="my-4">
+                <label for="searchBox" class="form-label">Search</label>
+                <input type="search" id="searchBox" class="form-control" placeholder="Type to search">
+            </div>
+
+            <div class="d-flex gap-2 mb-3" id="filters">
+                <button type="button" class="theme-secondary btn-outline filter-btn is-active" data-category="All" aria-pressed="true">All</button>
+                <button type="button" class="theme-secondary btn-outline filter-btn" data-category="Drinks" aria-pressed="false">Design</button>
+                <button type="button" class="theme-secondary btn-outline filter-btn" data-category="Snacks" aria-pressed="false">Photography</button>
+                <button type="button" class="theme-secondary btn-outline filter-btn" data-category="Meals" aria-pressed="false">Video</button>
+            </div>
         </div>
 
-        <div class="d-flex gap-2 mb-3" id="filters">
-            <button type="button" class="theme-secondary btn-outline filter-btn is-active" data-category="All" aria-pressed="true">All</button>
-            <button type="button" class="theme-secondary btn-outline filter-btn" data-category="Drinks" aria-pressed="false">Design</button>
-            <button type="button" class="theme-secondary btn-outline filter-btn" data-category="Snacks" aria-pressed="false">Photography</button>
-            <button type="button" class="theme-secondary btn-outline filter-btn" data-category="Meals" aria-pressed="false">Video</button>
-        </div>
-
-        </div>
+     <!-- CARDS FROM ARRAY -->
 
         <div class="row g-4 mt-5" id="gallery"></div>
     </main>
+
+
+    <!-- FOOTER -->
 
     <footer class="site-footer">
         <p>&copy; 2026 Braxton Rayan</p>
