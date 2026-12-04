@@ -17,7 +17,7 @@ function cardHTML(project) {
       <div class="card h-100">
         <div class="card-body d-flex flex-column">
           <h4 class="card-title">${project.category} • ${project.year}</h4>
-          <div class="ratio ratio-16x9"><img src="images/${project.image}" alt="${project.title}" class="w-100 h-100 object-fit-cover rounded-6"></div>
+          <div class="ratio ratio-16x9"><img src="images/${project.image}" alt="${project.alt}" class="w-100 h-100 object-fit-cover rounded-6"></div>
           <h3>${project.title}</h3>
           <p>${project.description}</p>
           <button type="button" class="theme-secondary btn-outline filter-btn mt-auto save-btn"\
