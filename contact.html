@@ -59,12 +59,17 @@
         </div>
 
         <div class="form-field mb-3">
-          <label class="form-label" for="inputGroupSelect01">Program</label>
+          <label class="form-label" for="inputGroupSelect01">Topic:</label>
           <select class="form-control" id="inputGroupSelect01">
-            <option selected>Choose...</option>
-            <option value="1">DEM</option>
-            <option value="2">CCIT</option>
-            <option value="3">PWC</option>
+            <option value="">Select a Topic</option>
+            <option>Project Collaboration</option>
+            <option>Freelance Opportunity</option>
+            <option>Photography Inquiry</option>
+            <option>Design Services</option>
+            <option>Website Development</option>
+            <option>Networking</option>
+            <option>Feedback on Portfolio</option>
+            <option>General Question</option>
           </select>
         </div>
 
@@ -78,10 +83,24 @@
           <label for="exampleCheck1">I agree to the Terms and Conditions.</label>
         </div>
 
-        <button type="submit" class="btn-solid theme-primary">Submit</button>
-      </form>
-    </div>
+      <button type="button" class="btn-solid theme-primary" data-bs-toggle="dialog" data-bs-target="#exampleDialog">
+        Submit
+      </button>
 
+      <dialog class="dialog" id="exampleDialog" aria-labelledby="exampleDialogLabel">
+        <div class="dialog-header">
+          <h1 class="dialog-title" id="exampleDialogLabel">Confirm submission</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+        </div>
+        <div class="dialog-body"><p>Are you sure you want to submit this form?</p>
+        </div>
+        <div class="dialog-footer">
+          <button type="button" class="btn-solid theme-secondary" data-bs-dismiss="dialog">Cancel</button>
+          <button type="submit" class="btn-solid theme-primary">Yes, submit</button>
+        </div>
+      </dialog>
+    </div>
+  </form>
   </main>
 
     <footer class="site-footer">
@@ -93,8 +112,5 @@
             </div>
         <p>Braxton.Rayan@mail.utoronto.ca</p>
     </footer>
-</body>
-</html>
-
 </body>
 </html>

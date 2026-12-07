@@ -1,12 +1,11 @@
 
-h1, h2, h3 {
+h1, h2, h3, label {
     font-family: 'Archivo Black', serif;
     }
 
 .card h4 {
     font-family: 'Archivo Black', serif;
-    color: #A7202F;
-    }
+}
 
 .site-header img {
     max-width: 400px;
@@ -30,13 +29,10 @@ h1, h2, h3 {
 .site-header nav a {
     font-family: 'Archivo Black', serif;
     text-decoration: none;
-    color: rgb(0, 0, 0);
-
 }
 
 .card {
-    border: 1px solid ECC757;
-    box-shadow: 5px 5px 30px #ECC757;
+    border: 3px solid #A7202F;
     display: flex;
     flex-direction: column;
     padding: 30px;
@@ -45,8 +41,7 @@ h1, h2, h3 {
 .project-sidebar {
   display: grid;
   gap: 1rem;
-  border: 1px solid black;
-  box-shadow: 5px 5px 10px black;
+  border: 1px solid #000;
 }
 
 .sidebar-card {
@@ -60,11 +55,9 @@ h1, h2, h3 {
     flex-direction: column;
     justify-content: space-between;
     padding: 20px;
-    margin: 40px;
+    margin: 20px;
     align-items: center;
     gap: 20px;
-    border: 1px solid black;
-    box-shadow: 5px 5px 10px black;
 }
 
 .site-footer img {
@@ -73,24 +66,24 @@ h1, h2, h3 {
 
 .social-links {
   display: flex;
-  gap: 20px;
+  gap: 120px;
 }
 
-.container p, li, strong {
+.container p, li, strong, option, input, textarea {
     font-family: 'playfair display', serif;
     font-size: 1.25rem;
 }
 
-button
-    {
+button  {
         font-family: 'Archivo Black', serif;
         font-size: 1.25rem;
         background-color: #106D50;
-        color: white;
+        color: #ecc757;
         border: none;
         padding: 10px 20px;
         cursor: pointer;
     }
+
 @media (min-width: 768px) {
     .site-header {
         flex-direction: row;
