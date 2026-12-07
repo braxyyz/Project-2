@@ -27,6 +27,7 @@ main h1, h2, h3, strong {
 
 .site-header {
   margin: 20px;
+  display: flex;
 }
 
 .site-header .navbar {
@@ -62,9 +63,14 @@ main h1, h2, h3, strong {
 
 .card {
   border: 3px solid #A7202F;
+}
+.project-card-content {
   display: flex;
   flex-direction: column;
-  padding: 30px;
+  gap: 1rem;
+}
+.project-card-content .save-btn {
+  margin-top: auto;
 }
 
 /* Detail Page Sidebar */
@@ -103,14 +109,15 @@ button {
   align-items: center;
   gap: 20px;
 }
-
 .site-footer img {
   max-width: 40px;
 }
-
 .social-links {
   display: flex;
-  gap: 120px;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
 }
 
 /* Responsive Layout */

@@ -32,6 +32,12 @@ AI was used to help generate written content for the website, including:
 
 The content was reviewed and edited before being added to the site.
 
+### Image Sizing and Layout
+
+AI was used to help understand how to make the project card images display consistently. The images originally had different dimensions and aspect ratios, which could make the cards look uneven.
+
+To fix this, the images were placed inside containers using Bootstrap's `ratio ratio-16x9` classes. The images were then styled with `w-100`, `h-100`, and `object-fit-cover`. This makes each image fill the same 16:9 space while cropping any extra portions as needed, keeping the cards visually consistent without stretching the images.
+
 ### JavaScript Debugging
 
 AI was used to help identify and fix JavaScript errors that occurred while developing the website.
@@ -40,14 +46,25 @@ One issue happened because the same `main.js` file was loaded on multiple pages.
 
 This caused errors such as:
 
-```javascript
-Cannot read properties of null
+`Cannot read properties of null`
 
-The if statement checked whether the element exists before trying to use it. If the element was found, the code runs normally. If the element does not exist on that page, the code is skipped.
+The issue was fixed by using conditional `if` statements to check whether an element exists before trying to use it. If the element is found, the code runs normally. If it does not exist on that page, the code is skipped.
 
-Without these checks, JavaScript would stop with an error when it tried to access elements that were not present, causing other features on the page to stop working as well.
+Without these checks, JavaScript could produce errors when trying to access elements that were not present, potentially preventing other features from working properly.
 
-AI helped explain the error messages, identify why the elements were returning null, and suggest the use of conditional checks to prevent the errors.
+AI helped explain the error messages, identify why the elements were returning `null`, and suggest conditional checks to prevent these errors.
+
+### Learning Resources and References
+
+In addition to AI, course materials and online resources were used throughout development.
+
+These included:
+
+- Labs 6, 7, and 8, which provided examples and guidance for HTML, CSS, Bootstrap, and JavaScript
+- [W3Schools](https://www.w3schools.com/) for code examples, explanations, and troubleshooting
+- Other online tutorials and documentation for understanding Bootstrap components, CSS styling, JavaScript functionality, and debugging errors
+
+These resources were used to understand code examples, adapt template code, and troubleshoot issues during development.
 
 ### Images
 

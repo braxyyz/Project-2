@@ -35,9 +35,12 @@
                 <li class="nav-item">
                     <a class="nav-link active" aria-current="page" href="contact.html">CONTACT</a>
                 </li>
-                <li class="nav-item">
-                    <a class="nav-link" id="themeBtn" href="#">DARK MODE</a>
+                <li>
+                  <button class="nav-link" type="button" id="themeBtn" aria-pressed="false">
+                      DARK MODE
+                  </button>
                 </li>
+                <li class="nav-item"><span class="nav-link" id="savedCount" aria-label="0 saved items" aria-live="polite">SAVED: <span id="savedNumber">0</span></span></li>
                 </ul>
             </div>
           </dialog>
@@ -89,7 +92,7 @@
         <div class="form-field">
           <label for="exampleFormControlTextarea2" class="form-label">Leave your comments here:</label>
           <textarea class="form-control" id="exampleFormControlTextarea2" rows="4" maxlength="1000"></textarea>
-          <small id="charCount">0 / 1000 characters</small>
+          <small id="charCount" aria-live="polite">0 / 1000 characters</small>
         </div>
 
         <div class="mb-5 mt-5 form-field">
@@ -103,7 +106,7 @@
 
         <dialog class="dialog" id="exampleDialog" aria-labelledby="exampleDialogLabel">
           <div class="dialog-header">
-            <h1 class="dialog-title" id="exampleDialogLabel">Confirm submission</h1>
+            <h2 class="dialog-title" id="exampleDialogLabel">Confirm submission</h2>
             <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
           </div>
           <div class="dialog-body"><p>Are you sure you want to submit this form?</p>

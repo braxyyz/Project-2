@@ -21,23 +21,24 @@ if (themeBtn) {
 }
 
 // CARDS FROM THE ARRAY
+
 function cardHTML(project) {
   return `
     <div class="col-12 md:col-6 lg:col-4">
       <div class="card h-100">
-        <div class="card-body d-flex flex-column">
-          <h4 class="card-title">${project.category} • ${project.year}</h4>
-          <div class="ratio ratio-16x9"><img src="images/${project.image}" alt="${project.alt}" class="w-100 h-100 object-fit-cover rounded-6"></div>
-          <h3>${project.title}</h3>
+        <div class="card-body project-card-content">
+          <h4 class="card-category">${project.category} • ${project.year}</h4>
+          <div class="ratio ratio-16x9">
+            <img src="images/${project.image}" alt="${project.alt}" class="w-100 h-100 object-fit-cover rounded-6">
+          </div>
+          <h3 class="card-title">${project.title}</h3>
           <p>${project.description}</p>
-          <button type="button" class="theme-secondary btn-outline filter-btn mt-auto save-btn"\
-                  data-id="${project.id}" aria-pressed="false"> Save </button>
+          <button type="button" class="theme-secondary btn-outline save-btn" data-id="${project.id}" aria-pressed="false" aria-label="Save ${project.title}">Save</button>
         </div>
       </div>
     </div>
   `;
 }
-
 const gallery = document.querySelector("#gallery");
 if (gallery) {
   gallery.innerHTML = projectportfolio.map(cardHTML).join("");
@@ -46,13 +47,14 @@ if (gallery) {
 
 // SAVED COUNT 
 const savedIds = [];
-const savedCount = document.querySelector("#savedCount");
+const savedCount = document.querySelector("#savedNumber");
 
 if (gallery && savedCount) {
   gallery.addEventListener("click", event => {
     const btn = event.target.closest(".save-btn");
 
     if (!btn) return;
+
     const id = Number(btn.dataset.id);
     const isSaved = btn.classList.toggle("is-saved");
 
@@ -70,9 +72,7 @@ if (gallery && savedCount) {
     }
 
     savedCount.textContent = savedIds.length;
-
   });
-
 }
 
 // READ MORE BUTTON
@@ -88,6 +88,7 @@ if (content && btn) {
   });
 
 }
+
 // CHARACTER COUNT
 const commentBox = document.querySelector("#exampleFormControlTextarea2");
 const charCount = document.querySelector("#charCount");

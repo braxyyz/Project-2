@@ -36,11 +36,13 @@
                     <li class="nav-item">
                         <a class="nav-link" href="contact.html">CONTACT</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" id="themeBtn" href="#">DARK MODE</a>
+                    <li>
+                        <button class="nav-link" type="button" id="themeBtn" aria-pressed="false">
+                            DARK MODE
+                        </button>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#" id="savedCount"> 0</a>
+                        <span class="nav-link" id="savedCount" aria-live="polite"> SAVED: <span id="savedNumber">0</span> </span>
                     </li>
                     </ul>
                 </div>
@@ -53,8 +55,8 @@
 
     <!-- CAROUSEL -->
         <div class="container mt-5">
-            <div id="carouselStackedIndicators" class="carousel slide">
-                <div class="carousel-inner rounded-5 ratio ratio-16x9">
+            <h1>Travel Photography</h1>
+                <div id="carouselStackedIndicators" class="carousel slide" aria-label="Travel photography carousel" aria-roledescription="carousel">                <div class="carousel-inner rounded-5 ratio ratio-16x9">
                     <div class="carousel-item active h-100">
                         <img src="images/cdmx.jpg" class="w-100 h-100 object-fit-cover" alt="A wide angle shot of a Cathedral in Mexico City in the night">
                     </div>
@@ -106,15 +108,17 @@
 
 
     <!-- FOOTER -->
+
     <footer class="site-footer">
         <p>&copy; 2026 Braxton Rayan</p>
-            <div class="social-links">
-                <a href="https://www.instagram.com/braxyyz/" target="_blank"> <img src="images/instagram.png" alt="Instagram"></a>
-                <a href="https://www.linkedin.com/in/braxtonrayan/" target="_blank"> <img src="images/linkedin.png" alt="LinkedIn"> </a>
-                <a href="https://github.com/braxyyz" target="_blank"><img src="images/github.png" alt="GitHub"></a>
-            </div>
-        <p>Braxton.Rayan@mail.utoronto.ca</p>
+        <div class="social-links" aria-label="Social media links">
+            <a href="https://www.instagram.com/braxyyz/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="images/instagram.png" alt="Instagram"></a>
+            <a href="https://www.linkedin.com/in/braxtonrayan/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img src="images/linkedin.png" alt="LinkedIn"></a>
+            <a href="https://github.com/braxyyz" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><img src="images/github.png" alt="GitHub"></a>
+        </div>
+        <p><a href="mailto:Braxton.Rayan@mail.utoronto.ca">Braxton.Rayan@mail.utoronto.ca</a></p>
     </footer>
+
 
 </body>
 </html>
