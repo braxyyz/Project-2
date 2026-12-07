@@ -10,35 +10,52 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
   <script type="module" src="js/bootstrap.bundle.min.js"></script>
-  <!-- defer runs your scripts after the page is ready. data.js must come before main.js -->
   <script src="js/data.js" defer></script>
   <script src="js/main.js" defer></script>
 </head>
+  
+<!-- HEADER WITH NAVBAR AND DRAWER -->
+  <header>
+  <nav class="navbar md:navbar-expand">
+  <div class="site-header container-fluid">
+      <a href="index.html"><img src="images/braxyyz.png" alt="'braxyyz' logo with each letter in a ransome note effect"/></a>
+      <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNavMenu">
+      <span class="navbar-toggler-icon"></span>
+      </button>
+      <dialog class="drawer drawer-end" id="navbarNavMenu">
 
-    <header class="site-header">
-        <a href="index.html"><img src="images/braxyyz.png" alt="logo"/></a>
-        <nav>
-        <ul class="nav justify-content-end">
-            <li class="nav-item">
-                <a class="nav-link" href="index.html">HOME</a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" href="detail.html">DETAIL</a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="contact.html">CONTACT</a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" id="themeBtn" href="#">DARK MODE</a>
-            </li>
-        </ul>
-        </nav>
-    </header>
+      <div class="drawer-body">
+          <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+              <a class="nav-link" href="index.html">HOME</a>
+          </li>
+          <li class="nav-item">
+              <a class="nav-link" href="detail.html">DETAIL</a>
+          </li>
+          <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="contact.html">CONTACT</a>
+          </li>
+          <li class="nav-item">
+              <a class="nav-link" id="themeBtn" href="#">DARK MODE</a>
+          </li>
+          <li class="nav-item">
+              <a class="nav-link" href="#" id="savedCount"> 0</a>
+          </li>
+          </ul>
+      </div>
+      </dialog>
+  </div>
+  </nav>
+  </header>
 
-    <main>
+  <main>
 
     <div class="container mt-5">
+    <h1>Let's Connect!</h1>
+    <p> Interested in collaborating or discussing future creative opportunities? I'd love to hear from you!</p>
+    </div>
 
+    <div class="container mt-5">
       <form>
         <div class="row">
           <div class="form-field md:col-6 mb-3 mt-5">
@@ -75,32 +92,34 @@
 
         <div class="form-field">
           <label for="exampleFormControlTextarea2" class="form-label">Leave your comments here:</label>
-          <textarea class="form-control" id="exampleFormControlTextarea2" rows="4"></textarea>
+          <textarea class="form-control" id="exampleFormControlTextarea2" rows="4" maxlength="1000"></textarea>
+          <small id="charCount">0 / 1000 characters</small>
         </div>
 
         <div class="mb-5 mt-5 form-field">
           <input type="checkbox" id="exampleCheck1" class="check">
-          <label for="exampleCheck1">I agree to the Terms and Conditions.</label>
+          <label for="exampleCheck1">I consent to the Terms and Conditions.</label>
         </div>
 
-      <button type="button" class="btn-solid theme-primary" data-bs-toggle="dialog" data-bs-target="#exampleDialog">
-        Submit
-      </button>
+          <button type="button" class="btn-solid theme-primary" data-bs-toggle="dialog" data-bs-target="#exampleDialog">
+            Submit
+          </button>
 
-      <dialog class="dialog" id="exampleDialog" aria-labelledby="exampleDialogLabel">
-        <div class="dialog-header">
-          <h1 class="dialog-title" id="exampleDialogLabel">Confirm submission</h1>
-          <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
-        </div>
-        <div class="dialog-body"><p>Are you sure you want to submit this form?</p>
-        </div>
-        <div class="dialog-footer">
-          <button type="button" class="btn-solid theme-secondary" data-bs-dismiss="dialog">Cancel</button>
-          <button type="submit" class="btn-solid theme-primary">Yes, submit</button>
-        </div>
-      </dialog>
+        <dialog class="dialog" id="exampleDialog" aria-labelledby="exampleDialogLabel">
+          <div class="dialog-header">
+            <h1 class="dialog-title" id="exampleDialogLabel">Confirm submission</h1>
+            <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+          </div>
+          <div class="dialog-body"><p>Are you sure you want to submit this form?</p>
+          </div>
+          <div class="dialog-footer">
+            <button type="button" class="btn-solid theme-secondary" data-bs-dismiss="dialog">Cancel</button>
+            <button type="submit" class="btn-solid theme-primary">Yes, submit</button>
+          </div>
+        </dialog>
+       </form>
     </div>
-  </form>
+
   </main>
 
     <footer class="site-footer">

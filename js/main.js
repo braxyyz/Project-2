@@ -2,13 +2,28 @@
 // DARK MODE TOGGLE
 const themeBtn = document.querySelector("#themeBtn");
 
-themeBtn.addEventListener("click", () => {
-  const root = document.documentElement;
-  const goDark = root.getAttribute("data-bs-theme") !== "dark";
-  root.setAttribute("data-bs-theme", goDark ? "dark" : "light");
-  themeBtn.textContent = goDark ? "LIGHT MODE" : "DARK MODE";
-  themeBtn.setAttribute("aria-pressed", goDark);
-});
+if (themeBtn) {
+
+  themeBtn.addEventListener("click", () => {
+
+    const root = document.documentElement;
+
+    const goDark =
+      root.getAttribute("data-bs-theme") !== "dark";
+
+    root.setAttribute(
+      "data-bs-theme",
+      goDark ? "dark" : "light"
+    );
+
+    themeBtn.textContent =
+      goDark ? "LIGHT MODE" : "DARK MODE";
+
+    themeBtn.setAttribute("aria-pressed", goDark);
+
+  });
+
+}
 
 // CARDS FROM THE ARRAY
 function cardHTML(project) {
@@ -28,27 +43,66 @@ function cardHTML(project) {
   `;
 }
 const gallery = document.querySelector("#gallery");
-gallery.innerHTML = projectportfolio.map(cardHTML).join("");
+if (gallery) {
+  gallery.innerHTML = projectportfolio.map(cardHTML).join("");
+}
 
 
 // SAVED COUNT 
-const savedIds = [];
-const savedCount = document.querySelector("#savedCount");
+if (gallery && savedCount) {
 
-gallery.addEventListener("click", event => {
-  const btn = event.target.closest(".save-btn");
-  if (!btn) return;
+  gallery.addEventListener("click", event => {
 
-  const id = Number(btn.dataset.id);
-  const isSaved = btn.classList.toggle("is-saved");
+    const btn = event.target.closest(".save-btn");
 
-  btn.textContent = isSaved ? "Saved" : "Save";
-  btn.setAttribute("aria-pressed", isSaved);
+    if (!btn) return;
 
-  if (isSaved) {
-    savedIds.push(id);
-  } else {
-    savedIds.splice(savedIds.indexOf(id), 1);
-  }
-  savedCount.textContent = savedIds.length;
-});
+    const id = Number(btn.dataset.id);
+
+    const isSaved = btn.classList.toggle("is-saved");
+
+    btn.textContent = isSaved ? "Saved" : "Save";
+    btn.setAttribute("aria-pressed", isSaved);
+
+    if (isSaved) {
+      savedIds.push(id);
+    } else {
+      savedIds.splice(savedIds.indexOf(id), 1);
+    }
+
+    savedCount.textContent = savedIds.length;
+
+  });
+
+}
+
+
+// READ MORE BUTTON
+const content = document.querySelector("#readMoreContent");
+const btn = document.querySelector("#readMoreBtn");
+
+if (content && btn) {
+
+  content.addEventListener("shown.bs.collapse", () => {
+    btn.textContent = "Show Less";
+  });
+
+  content.addEventListener("hidden.bs.collapse", () => {
+    btn.textContent = "Read More";
+  });
+
+}
+// CHARACTER COUNT
+const commentBox = document.querySelector("#exampleFormControlTextarea2");
+const charCount = document.querySelector("#charCount");
+
+if (commentBox && charCount) {
+
+  commentBox.addEventListener("input", () => {
+
+    charCount.textContent =
+      `${commentBox.value.length} / 1000 characters`;
+
+  });
+
+}

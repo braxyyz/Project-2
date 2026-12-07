@@ -10,18 +10,23 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
   <script type="module" src="js/bootstrap.bundle.min.js"></script>
-  <!-- defer runs your scripts after the page is ready. data.js must come before main.js -->
   <script src="js/data.js" defer></script>
   <script src="js/main.js" defer></script>
 </head>
 <body>
 
-    <!-- HEADER WITH NAVBAR -->
+    <!-- HEADER WITH NAVBAR AND DRAWER -->
+    <header>
+    <nav class="navbar md:navbar-expand">
+    <div class="site-header container-fluid">
+        <a href="index.html"><img src="images/braxyyz.png" alt="'braxyyz' logo with each letter in a ransome note effect"/></a>
+        <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNavMenu">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        <dialog class="drawer drawer-end" id="navbarNavMenu">
 
-    <header class="site-header">
-        <a href="index.html"><img src="images/braxyyz.png" alt="logo"/></a>
-        <nav>
-        <ul class="nav justify-content-end">
+        <div class="drawer-body">
+            <ul class="navbar-nav ms-auto">
             <li class="nav-item">
                 <a class="nav-link active" aria-current="page" href="index.html">HOME</a>
             </li>
@@ -37,14 +42,16 @@
             <li class="nav-item">
                 <a class="nav-link" href="#" id="savedCount"> 0</a>
             </li>
-        </ul>
-        </nav>
+            </ul>
+        </div>
+        </dialog>
+    </div>
+    </nav>
     </header>
 
     <main>
 
     <!-- CAROUSEL -->
-
         <div class="container mt-5">
             <div id="carouselStackedIndicators" class="carousel slide">
                 <div class="carousel-inner rounded-5 ratio ratio-16x9">
@@ -85,7 +92,7 @@
                 <input type="search" id="searchBox" class="form-control" placeholder="Type to search">
             </div>
 
-            <div class="d-flex gap-2 mb-3" id="filters">
+            <div class="d-flex flex-wrap justify-content-right gap-2 mb-3" id="filters">
                 <button type="button" class="theme-secondary btn-outline filter-btn is-active" data-category="All" aria-pressed="true">All</button>
                 <button type="button" class="theme-secondary btn-outline filter-btn" data-category="Drinks" aria-pressed="false">Design</button>
                 <button type="button" class="theme-secondary btn-outline filter-btn" data-category="Snacks" aria-pressed="false">Photography</button>
@@ -93,14 +100,13 @@
             </div>
         </div>
 
-     <!-- CARDS FROM ARRAY -->
-
+            <!-- CARDS FROM ARRAY -->
         <div class="row g-4 mt-5" id="gallery"></div>
+
     </main>
 
 
     <!-- FOOTER -->
-
     <footer class="site-footer">
         <p>&copy; 2026 Braxton Rayan</p>
             <div class="social-links">
