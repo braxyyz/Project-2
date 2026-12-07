@@ -34,17 +34,20 @@ The content was reviewed and edited before being added to the site.
 
 ### JavaScript Debugging
 
-AI was used to help debug JavaScript code throughout the project.
+AI was used to help identify and fix JavaScript errors that occurred while developing the website.
 
-During development, I encountered several issues that prevented features from working correctly. Examples included:
+One issue happened because the same `main.js` file was loaded on multiple pages. Some JavaScript features were looking for elements such as the gallery, character counter, and read more section even when those elements did not exist on the current page.
 
-- Cards not rendering from the data array
-- Event listeners causing errors on pages where certain elements did not exist
-- The save button and saved counter producing errors
-- The Read More / Show Less button not updating correctly
-- The live character counter not working as expected
+This caused errors such as:
 
-AI helped identify the causes of these errors, explain the error messages, and suggest possible fixes. The final implementation, testing, and integration of the code were completed by me.
+```javascript
+Cannot read properties of null
+
+The if statement checked whether the element exists before trying to use it. If the element was found, the code runs normally. If the element does not exist on that page, the code is skipped.
+
+Without these checks, JavaScript would stop with an error when it tried to access elements that were not present, causing other features on the page to stop working as well.
+
+AI helped explain the error messages, identify why the elements were returning null, and suggest the use of conditional checks to prevent the errors.
 
 ### Images
 
@@ -68,8 +71,4 @@ The website includes:
 ## Author
 
 **Braxton Rayan**  
-<<<<<<< HEAD
 University of Toronto Mississauga
-=======
-University of Toronto Mississauga
->>>>>>> 58ee2e5 (v14-readmeupdated)
