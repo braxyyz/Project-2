@@ -11,16 +11,12 @@ The website includes:
 - A contact page with a responsive contact form
 - Interactive JavaScript features such as saved items, a character counter, dark mode, and expandable content
 
----
-
 ## Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
 - Bootstrap 6
-
----
 
 ## AI Usage Statement
 
@@ -59,8 +55,6 @@ All images used in this project are either:
 
 No copyrighted images were intentionally used without permission.
 
----
-
 ## Accessibility Features
 
 The website includes:
@@ -71,11 +65,7 @@ The website includes:
 - ARIA attributes where appropriate
 - Responsive layouts for mobile, tablet, and desktop devices
 
----
-
 ## Author
 
 **Braxton Rayan**  
 University of Toronto Mississauga
-
----
