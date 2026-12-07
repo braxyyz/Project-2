@@ -49,12 +49,10 @@ const savedIds = [];
 const savedCount = document.querySelector("#savedCount");
 
 if (gallery && savedCount) {
-
   gallery.addEventListener("click", event => {
     const btn = event.target.closest(".save-btn");
 
     if (!btn) return;
-
     const id = Number(btn.dataset.id);
     const isSaved = btn.classList.toggle("is-saved");
 
