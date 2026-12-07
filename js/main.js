@@ -5,20 +5,15 @@ const themeBtn = document.querySelector("#themeBtn");
 if (themeBtn) {
 
   themeBtn.addEventListener("click", () => {
-
     const root = document.documentElement;
-
     const goDark =
       root.getAttribute("data-bs-theme") !== "dark";
-
     root.setAttribute(
-      "data-bs-theme",
-      goDark ? "dark" : "light"
+      "data-bs-theme", goDark ? "dark" : "light"
     );
 
     themeBtn.textContent =
       goDark ? "LIGHT MODE" : "DARK MODE";
-
     themeBtn.setAttribute("aria-pressed", goDark);
 
   });
@@ -42,6 +37,7 @@ function cardHTML(project) {
     </div>
   `;
 }
+
 const gallery = document.querySelector("#gallery");
 if (gallery) {
   gallery.innerHTML = projectportfolio.map(cardHTML).join("");
@@ -52,13 +48,10 @@ if (gallery) {
 if (gallery && savedCount) {
 
   gallery.addEventListener("click", event => {
-
     const btn = event.target.closest(".save-btn");
-
+    
     if (!btn) return;
-
     const id = Number(btn.dataset.id);
-
     const isSaved = btn.classList.toggle("is-saved");
 
     btn.textContent = isSaved ? "Saved" : "Save";
@@ -69,7 +62,6 @@ if (gallery && savedCount) {
     } else {
       savedIds.splice(savedIds.indexOf(id), 1);
     }
-
     savedCount.textContent = savedIds.length;
 
   });
@@ -82,11 +74,9 @@ const content = document.querySelector("#readMoreContent");
 const btn = document.querySelector("#readMoreBtn");
 
 if (content && btn) {
-
   content.addEventListener("shown.bs.collapse", () => {
     btn.textContent = "Show Less";
   });
-
   content.addEventListener("hidden.bs.collapse", () => {
     btn.textContent = "Read More";
   });
@@ -97,12 +87,8 @@ const commentBox = document.querySelector("#exampleFormControlTextarea2");
 const charCount = document.querySelector("#charCount");
 
 if (commentBox && charCount) {
-
   commentBox.addEventListener("input", () => {
-
-    charCount.textContent =
-      `${commentBox.value.length} / 1000 characters`;
-
+    charCount.textContent = `${commentBox.value.length} / 1000 characters`;
   });
 
 }
