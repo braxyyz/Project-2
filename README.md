@@ -68,4 +68,8 @@ The website includes:
 ## Author
 
 **Braxton Rayan**  
+<<<<<<< HEAD
 University of Toronto Mississauga
+=======
+University of Toronto Mississauga
+>>>>>>> 58ee2e5 (v14-readmeupdated)
