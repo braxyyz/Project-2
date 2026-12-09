@@ -13,8 +13,10 @@
   <script src="js/data.js" defer></script>
   <script src="js/main.js" defer></script>
 </head>
-  
+<body>
+
 <!-- HEADER WITH NAVBAR AND DRAWER -->
+
   <header>
     <nav class="navbar md:navbar-expand">
       <div class="site-header container-fluid">
@@ -92,6 +94,9 @@
         <div class="form-field">
           <label for="exampleFormControlTextarea2" class="form-label">Leave your comments here:</label>
           <textarea class="form-control" id="exampleFormControlTextarea2" rows="4" maxlength="1000"></textarea>
+          
+  <!-- LIVE CHARACTER COUNTER -->
+          
           <small id="charCount" aria-live="polite">0 / 1000 characters</small>
         </div>
 
@@ -99,6 +104,8 @@
           <input type="checkbox" id="exampleCheck1" class="check">
           <label for="exampleCheck1">I consent to the Terms and Conditions.</label>
         </div>
+
+  <!-- CONFIRMATION DIALOG -->
 
           <button type="button" class="btn-solid theme-primary" data-bs-toggle="dialog" data-bs-target="#exampleDialog">
             Submit
@@ -120,6 +127,8 @@
     </div>
   </main>
 
+  <!-- FOOTER -->
+
   <footer class="site-footer">
       <p>&copy; 2026 Braxton Rayan</p>
           <div class="social-links">
@@ -129,5 +138,6 @@
           </div>
       <p>Braxton.Rayan@mail.utoronto.ca</p>
   </footer>
+
 </body>
 </html>

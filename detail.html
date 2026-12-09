@@ -14,6 +14,8 @@
   <script src="js/main.js" defer></script>
 </head>
 
+<body>
+
   <!-- HEADER WITH NAVBAR AND DRAWER -->
   <header>
     <nav class="navbar md:navbar-expand">
@@ -49,112 +51,107 @@
   </header>
 
   <main class="container py-5">
-      <section class="mb-5">
-        <h1>Urban Perspectives Photography Series</h1>
-        <p class="lead">
-          Urban Perspectives is a photography project that explores the energy,
-          architecture, and human stories that shape modern urban environments.
-          Through careful composition and visual storytelling, the collection
-          highlights overlooked details and moments from everyday city life.
-        </p>
-      </section>
+    <section class="mb-5">
+      <h1>Urban Perspectives Photography Series</h1>
+      <p>Urban Perspectives is a photography project that explores the energy,
+        architecture, and human stories that shape modern urban environments.
+        Through careful composition and visual storytelling, the collection
+        highlights overlooked details and moments from everyday city life.
+      </p>
+    </section>
 
-    <div class="row g-5">
+  <div class="row g-5">
+    <article class="col-12 md:col-8">
+      <h2>Project Background</h2>
+      <p>The project began as an exploration of how architecture, movement, and culture interact within dense urban spaces. Through multiple photography sessions, I documented various locations and focused on capturing authentic moments that reveal the character of each city.</p>
 
-      <article class="col-12 md:col-8">
-        <h2>Project Background</h2>
-        <p>The project began as an exploration of how architecture, movement, and culture interact within dense urban spaces. Through multiple photography sessions, I documented various locations and focused on capturing authentic moments that reveal the character of each city.</p>
+      <div class="collapse" id="readMoreContent">
+        <h2>Creative Process</h2>
 
-        <div class="collapse" id="readMoreContent">
-          <h2>Creative Process</h2>
-
-          <h3>Research & Inspiration</h3>
+        <h3>Research & Inspiration</h3>
           <p>Studied architectural photography, street photography techniques, and the work of contemporary photographers to establish a visual direction for the project.</p>
 
-          <h3>Planning</h3>
+        <h3>Planning</h3>
           <p>Selected locations based on lighting conditions, foot traffic, and architectural interest. Shooting schedules were created to maximize opportunities during golden hour and evening lighting.</p>
 
-          <h3>Execution</h3>
+        <h3>Execution</h3>
           <p>Photographs were captured using a mixture of wide-angle and focused compositions to balance environmental context with storytelling details.</p>
 
-          <h3>Post-Production</h3>
+        <h3>Post-Production</h3>
           <p>Final images were edited to create a consistent visual style while preserving the authenticity of each scene.</p>
 
-          <h2>Outcomes</h2>
+        <h2>Outcomes</h2>
           <ul>
             <li>Produced a curated collection of 25 photographs.</li>
             <li>Improved composition and editing workflows.</li>
             <li>Strengthened visual storytelling skills.</li>
             <li>Created portfolio-ready exhibition pieces.</li>
           </ul>
+      </div>
 
-        </div>
-
-        <!-- READ MORE BUTTON -->
-        <button class="btn-outline theme-secondary mt-3" type="button" data-bs-toggle="collapse" data-bs-target="#readMoreContent" aria-expanded="false" aria-controls="readMoreContent" id="readMoreBtn">Read More</button>
+      <!-- READ MORE BUTTON -->
+      <button class="btn-outline theme-secondary mt-3" type="button" data-bs-toggle="collapse" data-bs-target="#readMoreContent" aria-expanded="false" aria-controls="readMoreContent" id="readMoreBtn">Read More</button>
 
         <!-- ACCORDION -->
-        <section class="mt-5">
-          <h2>Project FAQ</h2>
-          <div class="accordion" id="projectFAQ">
-            <div class="accordion-item">
-              <h3 class="accordion-header"><button class="btn-solid theme-primary" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="false" aria-controls="faq1">What camera was used?</button></h3>
-              <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#projectFAQ">
-                <div class="accordion-body">The project was photographed using a Canon EOS camera with a combination of wide-angle and portrait lenses.</div>
-              </div>
-
-            </div>
-            <div class="accordion-item">
-              <h3 class="accordion-header"><button class="btn-solid theme-primary" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">How long did the project take?</button></h3>
-              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#projectFAQ">
-                <div class="accordion-body">The entire project was completed over a six-week period, including planning, photography, editing, and presentation.</div>
-              </div>
-            </div>
-
-            <div class="accordion-item">
-              <h3 class="accordion-header"><button class="btn-solid theme-primary" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">What was the biggest challenge?</button></h3>
-              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#projectFAQ">
-                <div class="accordion-body">Capturing busy urban environments while maintaining strong composition and visual clarity required extensive planning and patience.</div>
-              </div>
+      <section class="mt-5">
+        <h2>Project FAQ</h2>
+        <div class="accordion" id="projectFAQ">
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="btn-solid theme-primary" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="false" aria-controls="faq1">What camera was used?</button></h3>
+            <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#projectFAQ">
+              <div class="accordion-body">The project was photographed using a Canon EOS camera with a combination of wide-angle and portrait lenses.</div>
             </div>
 
           </div>
-        </section>
-      </article>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="btn-solid theme-primary" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">How long did the project take?</button></h3>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#projectFAQ">
+              <div class="accordion-body">The entire project was completed over a six-week period, including planning, photography, editing, and presentation.</div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="btn-solid theme-primary" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">What was the biggest challenge?</button></h3>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#projectFAQ">
+              <div class="accordion-body">Capturing busy urban environments while maintaining strong composition and visual clarity required extensive planning and patience.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </article>
 
       <!-- SIDEBAR -->
-      <aside class="col-12 md:col-4">
+    <aside class="col-12 md:col-4">
+      <div class="project-sidebar">
+        <section class="sidebar-card">
+          <h3>Project Information</h3>
+          <p><strong>Type:</strong> Photography Portfolio</p>
+          <p><strong>Role:</strong> Photographer & Editor</p>
+          <p><strong>Duration:</strong> 6 Weeks</p>
+          <p><strong>Completed:</strong> October 2026</p>
+        </section>
 
-        <div class="project-sidebar">
-          <section class="sidebar-card">
-            <h3>Project Information</h3>
-            <p><strong>Type:</strong> Photography Portfolio</p>
-            <p><strong>Role:</strong> Photographer & Editor</p>
-            <p><strong>Duration:</strong> 6 Weeks</p>
-            <p><strong>Completed:</strong> October 2026</p>
-          </section>
+        <section class="sidebar-card">
+          <h3>Tools Used</h3>
+          <ul>
+            <li>Adobe Lightroom</li>
+            <li>Adobe Photoshop</li>
+            <li>Canon EOS Camera</li>
+          </ul>
+        </section>
 
-          <section class="sidebar-card">
-            <h3>Tools Used</h3>
-            <ul>
-              <li>Adobe Lightroom</li>
-              <li>Adobe Photoshop</li>
-              <li>Canon EOS Camera</li>
-            </ul>
-          </section>
-
-          <section class="sidebar-card">
-            <h3>Skills</h3>
-            <ul>
-              <li>Photography</li>
-              <li>Composition</li>
-              <li>Image Editing</li>
-              <li>Visual Storytelling</li>
-            </ul>
-          </section>
-        </div>
-      </aside>
-    </div>
+        <section class="sidebar-card">
+          <h3>Skills</h3>
+          <ul>
+            <li>Photography</li>
+            <li>Composition</li>
+            <li>Image Editing</li>
+            <li>Visual Storytelling</li>
+          </ul>
+        </section>
+      </div>
+    </aside>
+  </div>
 
   </main>
 
@@ -169,7 +166,6 @@
       </div>
       <p><a href="mailto:Braxton.Rayan@mail.utoronto.ca">Braxton.Rayan@mail.utoronto.ca</a></p>
   </footer>
-
 
 </body>
 </html>
